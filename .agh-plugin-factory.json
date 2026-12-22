@@ -1,8 +1,10 @@
 {
   "managedBy": "agh-plugin-factory",
-  "phase": "initializing",
   "packageName": "agh-liketavern",
+  "version": "0.7.0",
   "canonicalId": "npm:dsh-liketavern@0.7.0",
+  "originRepo": "Amakurai/dsh-liketavern",
   "sourceDigest": "sha256:c9fba08dec9c21bdcf1aceac9b662f44b1ae91884e8605211aad0554d5408ba6",
-  "candidateDigest": "sha256:466a352635ec0dfdc287007c3b2756f24b2c8585806320be2a996e1a506662f7"
+  "candidateDigest": "sha256:466a352635ec0dfdc287007c3b2756f24b2c8585806320be2a996e1a506662f7",
+  "updatedAt": "2026-12-22T20:40:09.154Z"
 }
